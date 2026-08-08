@@ -4,7 +4,7 @@ Sistema de gerenciamento de estoque desenvolvido em Python utilizando SQLite
 ## Tecnologias:
 - Python
 - SQLite
--SQL
+- SQL
 
 ## Funcionalidades:
 - Listar produtos
@@ -16,4 +16,16 @@ Sistema de gerenciamento de estoque desenvolvido em Python utilizando SQLite
 ## Como executar:
 - Clone o repositório
 ```bash
-git https://github.com/DeividAllan2007/gerenciador_estoque.git
+git clone https://github.com/DeividAllan2007/gerenciador_estoque.git
+```
+
+Entre na pasta:
+```bash 
+com cd gerenciador_estoque
+```
+
+Execute o programa:
+```bash
+python gerenciador_estoque.py 
+```
+O banco de dados 'estoque.db' vai ser criado automaticamente
